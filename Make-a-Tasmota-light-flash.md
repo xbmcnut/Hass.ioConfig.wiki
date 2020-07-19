@@ -1,5 +1,5 @@
 **Example:**
-````
+```
 # alarm_light_flash_blue:
   alias: 'Blue Light using Flash'
   sequence:      
