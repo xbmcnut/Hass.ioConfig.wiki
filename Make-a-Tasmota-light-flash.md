@@ -6,7 +6,7 @@
     - service: mqtt.publish
       data:
         topic: "cmnd/office_rgb/backlog"
-        payload: "color 0,0,255,0; power 3" # color R,G,B,White Level; #
+        payload: "color 0,0,255,0; power 3" # color R,G,B,White Level;
         retain: false
     - delay: 00:00:07
     - service: light.turn_off
@@ -16,7 +16,7 @@
 Fix for HEX error
 https://github.com/arendst/Tasmota/issues/3916#issuecomment-627876089
 
-Commands for Tasmota https://tasmota.github.io/docs/Commands/ ##
+Commands for Tasmota https://tasmota.github.io/docs/Commands/
 
 **Power<x>**
 Control the corresponding power state (1..8) (also restarts PulseTime)<x>
