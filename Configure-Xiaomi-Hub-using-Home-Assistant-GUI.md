@@ -17,3 +17,4 @@ gw_mac: 34MACOFGATEWAY0B
 ringtone_id: 10
 ringtone_vol: 5
 ```
+More info [here](https://www.home-assistant.io/integrations/xiaomi_aqara/#service-xiaomi_aqaraplay_ringtone) [LINK]
