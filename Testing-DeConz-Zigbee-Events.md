@@ -7,3 +7,5 @@ event: 1000
 ```
 
 The event id: is the name in the DeConz integration all lowercase with an underscore between words.
+
+**TIP**: To listen to all events, simple pop in a `*`
