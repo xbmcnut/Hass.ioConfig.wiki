@@ -17,12 +17,13 @@
 
 FYI, the new OTA URL is http://thehackbox.org/tasmota
 
-## Settings Time, Daylight Savings and NTP info
-# VIA SERIAL:
+# Settings Time, Daylight Savings and NTP info
+Examples given are for Auckland/Pacific
+## VIA SERIAL:
 `Backlog Timezone 99; TimeDST 1,0,9,1,2,780; TimeSTD 1,1,4,1,3,720; latitude -36.80880519999999; longitude 174.69121730000006; NtpServer 0.oceania.pool.ntp.org;`
 `NtpServer2 1.oceania.pool.ntp.org; NtpServer3 2.oceania.pool.ntp.org`
 
-# VIA MQTT
+## VIA MQTT
 cmnd/tasmotas/backlog [for all devices using the default grouptopic] or
 cmnd/device_name/backlog
 
