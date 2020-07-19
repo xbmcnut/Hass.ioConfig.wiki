@@ -36,3 +36,19 @@ NtpServer2 1.oceania.pool.ntp.org; NtpServer3 2.oceania.pool.ntp.org
 ```
 
 Test with `status 7` in the console
+
+## Print out the rules that have been programmed:
+**VIA SERIAL:**
+`Backlog Rule1; Rule2; Rule3`
+
+**VIA MQTT:**
+`cmnd/tasmotas/backlog` [for all devices using the default grouptopic] or
+`cmnd/device_name/backlog`
+
+Then use the following as the payload:
+`Backlog Rule1; Rule2; Rule3`
+
+**Also easily seen in the Tasmota Device Manager**
+
+Display the template, module and GPIO assignments:
+Backlog Template; Module; GPIO 255
