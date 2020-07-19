@@ -1,4 +1,4 @@
-## Programming Tasmota Devices using MQTT commands
+# Programming Tasmota Devices using MQTT commands
 
 # Set grouptopic for old Sonoff devices
 `cmnd/sonoffs/GroupTopic` with the payload `tasmotas`
