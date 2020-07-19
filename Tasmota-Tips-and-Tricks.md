@@ -46,9 +46,17 @@ Test with `status 7` in the console
 `cmnd/device_name/backlog`
 
 Then use the following as the payload:
-`Backlog Rule1; Rule2; Rule3`
+`Rule1; Rule2; Rule3`
 
 **Also easily seen in the Tasmota Device Manager**
 
-Display the template, module and GPIO assignments:
-Backlog Template; Module; GPIO 255
+## Display the template, module and GPIO assignments:
+**VIA SERIAL:**
+`Backlog Template; Module; GPIO 255`
+
+**VIA MQTT:**
+`cmnd/tasmotas/backlog` [for all devices using the default grouptopic] or
+`cmnd/device_name/backlog`
+
+Then use the following as the payload:
+`Template; Module; GPIO 255`
