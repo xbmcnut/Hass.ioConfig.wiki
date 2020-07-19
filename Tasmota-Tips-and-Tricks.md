@@ -14,3 +14,5 @@
 
 ## Adjust the Sensor update period
 `TelePeriod 60` [value in seconds]. This can also be set in the GUI under logging.
+
+FYI, the new OTA URL is http://thehackbox.org/tasmota
