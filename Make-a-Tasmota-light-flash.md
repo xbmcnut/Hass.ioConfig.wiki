@@ -18,7 +18,7 @@ https://github.com/arendst/Tasmota/issues/3916#issuecomment-627876089
 
 Commands for Tasmota https://tasmota.github.io/docs/Commands/
 
-**Power<x>**
+# Power<x>
 
 Control the corresponding power state (1..8) (also restarts PulseTime)<x>
 0 / off / false = turn OFF
