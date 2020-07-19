@@ -1,6 +1,8 @@
+Conditions can also be part of an action. You can combine multiple service calls and conditions in a single action, and they will be processed in the order you put them in. If the result of a condition is false, the action will stop there so any service calls after that condition will not be executed.
+
 More info here https://www.home-assistant.io/docs/automation/action/ 
 
-**Example:**
+**Working Example:**
 ```
     action:
       - service: rest_command.move_to_preset_02_07s
