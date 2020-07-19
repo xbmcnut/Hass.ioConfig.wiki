@@ -8,7 +8,7 @@ TBC...
 ```
 
 ```
-# syno_notify:
+# syno_notify_engine.yaml:
   alias: 'Syno Notifier'
   sequence:
     - service: notify.hass_synochat
