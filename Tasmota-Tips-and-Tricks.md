@@ -37,7 +37,7 @@ NtpServer2 1.oceania.pool.ntp.org; NtpServer3 2.oceania.pool.ntp.org
 
 Test with `status 7` in the console
 
-## Print out the rules that have been programmed:
+# Print out the rules that have been programmed:
 **VIA SERIAL:**
 `Backlog Rule1; Rule2; Rule3`
 
@@ -50,7 +50,7 @@ Then use the following as the payload:
 
 **Also easily seen in the [Tasmota Device Manager](https://github.com/jziolkowski/tdm)**
 
-## Display the template, module and GPIO assignments:
+# Display the template, module and GPIO assignments:
 **VIA SERIAL:**
 `Backlog Template; Module; GPIO 255`
 
