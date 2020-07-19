@@ -18,7 +18,7 @@ https://github.com/arendst/Tasmota/issues/3916#issuecomment-627876089
 
 Commands for Tasmota https://tasmota.github.io/docs/Commands/
 
-# Power<x>
+### Power<x>
 
 Control the corresponding power state (1..8) (also restarts PulseTime)<x>
 0 / off / false = turn OFF
@@ -27,11 +27,11 @@ Control the corresponding power state (1..8) (also restarts PulseTime)<x>
 3 / blink = toggle power for BlinkCount times each BlinkTime duration (at the end of blink, power state is returned to pre-blink state)
 4 / blinkoff = stop blink sequence and return power state to pre-blink state
 
-**BlinkTime**
+### BlinkTime
 
 2..3600 set duration, in 0.1 second increments, to blink aka toggle Power (does not control the status LED)
 
-**BlinkCount**
+### BlinkCount
 
 Number of relay toggles (blinks) (does not control the status LED)
 0 = blink many times before restoring power state
