@@ -12,7 +12,7 @@
 ## Send new WiFi credentials to multiple devices in a defined group using MQTT and grouptopic
 `cmnd/garage/backlog` with the backlog payload e.g. SSID1 yourSSID; password1 yourpassword1; SSID2 your2ndSSID; password2 your2ndpassword
 
-## Adjust the Sensor update period
+# Adjust the Sensor update period
 `TelePeriod 60` [value in seconds]. This can also be set in the GUI under logging.
 
 
