@@ -18,9 +18,9 @@ https://github.com/arendst/Tasmota/issues/3916#issuecomment-627876089
 
 Commands for Tasmota https://tasmota.github.io/docs/Commands/
 
-### Power<x>
+### Power`<x>`
 
-Control the corresponding power state (1..8) (also restarts PulseTime)<x>
+Control the corresponding power state (1..8) (also restarts PulseTime)`<x>`
 ```
 0 / off / false = turn OFF
 1 / on / true = turn ON
@@ -35,8 +35,10 @@ Control the corresponding power state (1..8) (also restarts PulseTime)<x>
 ### BlinkCount
 
 Number of relay toggles (blinks) (does not control the status LED)
+```
 0 = blink many times before restoring power state
 1..32000 = set number of blinks (default = 10)
 color 1 (red)
 color 2 (green)
 color 3 (blue)
+```
