@@ -6,6 +6,7 @@
 ```
 gw_mac: 34MACOFGATEWAY0B
 ```
+![image](https://user-images.githubusercontent.com/1492137/87875228-ef8eca00-ca23-11ea-847a-2a9803c2ec11.png)
 You have 30 seconds to perform the pairing process on the device you want to add.
 
 # Play a ringtone (doorbell):
