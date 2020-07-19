@@ -1,10 +1,10 @@
 TBC...
 
 ```
-      - service: script.syno_notify_engine
-        data_template:
-          message: "The Pool Gate just opened"
-          image: pool_gate.jpg
+- service: script.syno_notify_engine
+  data_template:
+    message: "The Pool Gate just opened"
+    image: pool_gate.jpg
 ```
 
 ```
