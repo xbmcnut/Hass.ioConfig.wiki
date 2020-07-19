@@ -1,6 +1,6 @@
 # Programming Tasmota Devices using MQTT commands
 
-# Set grouptopic for old Sonoff devices
+## Set grouptopic for old Sonoff devices
 `cmnd/sonoffs/GroupTopic` with the payload `tasmotas`
 
 Use grouptopic to set Dark Mode supported in version 7.x >?
