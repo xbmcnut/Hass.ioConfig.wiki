@@ -20,6 +20,7 @@
 
 # Settings Time, Daylight Savings and NTP info
 **Examples given are for Auckland/Pacific**
+
 **VIA SERIAL:**
 ```
 Backlog Timezone 99; TimeDST 1,0,9,1,2,780; TimeSTD 1,1,4,1,3,720; latitude -36.somerandomnumber; longitude 174.somerandomnumber; NtpServer 0.oceania.pool.ntp.org;
