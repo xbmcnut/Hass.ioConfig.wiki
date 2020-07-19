@@ -48,7 +48,7 @@ Test with `status 7` in the console
 Then use the following as the payload:
 `Rule1; Rule2; Rule3`
 
-**Also easily seen in the Tasmota Device Manager**
+**Also easily seen in the [Tasmota Device Manager](https://github.com/jziolkowski/tdm)**
 
 ## Display the template, module and GPIO assignments:
 **VIA SERIAL:**
