@@ -1,4 +1,4 @@
-In the service call, the `message` "The Pool Gate just opened" is automatically populated in the `message` section for the `syno_notify_engine.yaml `file as is the `image` field. In this way, you can re-use one script and just fill in the missing data.
+In the service call, the `message` "The Pool Gate just opened" is automatically populated in the `message` section for the `syno_notify_engine.yaml `file, as is the `image` field. In this way, you can re-use one script and just fill in the missing data.
 
 ```
 - service: script.syno_notify_engine
