@@ -18,4 +18,5 @@ TBC...
 1 x UniFi 8-port switch  
 2 x UniFi AC-Lite AP  
 1 x UniFi AC-Pro AP
-1 x UNiFi USG  
+1 x UNiFi USG 
+1 x Synology RS814+ NAS (Docker: MQTT, TasmoAdmin, UniFi Controller and AdGuard)   
