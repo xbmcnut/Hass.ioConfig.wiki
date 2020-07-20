@@ -10,3 +10,12 @@ TBC...
 4 x Google Home Mini  
 3 x Chromecast  
 4 x Chromecast Audio  
+
+### Network
+1 x UniFi 16-port PoE switch  
+1 x UniFi 24-port switch  
+1 x UniFi 8-port PoE switch  
+1 x UniFi 8-port switch  
+2 x UniFi AC-Lite AP  
+1 x UniFi AC-Pro AP
+1 x UNiFi USG  
