@@ -16,7 +16,7 @@
 `cmnd/tasmotas/backlog` with the backlog command as the payload which will either be something like `OtaUrl http://thehackbox.org/tasmota/release/tasmota.bin` or `OtaUrl 1` [to use the firmware default]
 
 ## [Update](https://tasmota.github.io/docs/Upgrading/) all devices in one go
-`cmnd/tasmotas/backlog` with the backlog command as the payload e.g. `Update 1` [to use the defaults]
+`cmnd/tasmotas/backlog` with the backlog command as the payload e.g. `Upgrade 1` [to use the defaults]
 
 # Adjust the Sensor update period
 `TelePeriod 60` [value in seconds]. This can also be set in the GUI under logging.
