@@ -12,6 +12,9 @@
 ## Send new WiFi credentials to multiple devices in a defined group using MQTT and grouptopic
 `cmnd/garage/backlog` with the backlog payload e.g. SSID1 yourSSID; password1 yourpassword1; SSID2 your2ndSSID; password2 your2ndpassword
 
+## Send a new update URL to all devices
+`cmnd/tasmotas/backlog` with the backlog command as the payload which will either be something like `OtaUrl http://thehackbox.org/tasmota/release/tasmota.bin` or `OtaUrl 1` [to use the firmware default]
+
 # Adjust the Sensor update period
 `TelePeriod 60` [value in seconds]. This can also be set in the GUI under logging.
 
