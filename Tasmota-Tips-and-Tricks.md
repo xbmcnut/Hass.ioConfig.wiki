@@ -15,9 +15,6 @@
 # Adjust the Sensor update period
 `TelePeriod 60` [value in seconds]. This can also be set in the GUI under logging.
 
-
-**FYI, the new OTA URL is** http://thehackbox.org/tasmota
-
 # Settings Time, Daylight Savings and NTP info
 **Examples given are for Auckland/Pacific**
 
