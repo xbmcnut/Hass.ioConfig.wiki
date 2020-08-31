@@ -3,3 +3,4 @@ Welcome to Pete's Hass.ioConfig wiki!
 A collection of my tips and tricks for Home Assistant, Tasmota, MQTT and others. See the right-hand menu for topics and navigation. You'll find some of my complete package files [here.](https://gist.github.com/xbmcnut) [**LINK**]
 
 * [Adding a Shelly Door Window sensor with MQTT](https://github.com/xbmcnut/Hass.ioConfig/wiki/Adding-a-Shelly-Door-Window-sensor-with-MQTT)
+* [Conditions | Add inside Actions](https://github.com/xbmcnut/Hass.ioConfig/wiki/Conditions-%7C-Add-inside-Actions)
