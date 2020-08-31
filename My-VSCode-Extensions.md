@@ -5,3 +5,4 @@ VSCode is the goto Home Assistant editor. With the addition of a few extensions,
 alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" /></a>
 
 * [Home Assistant Config Helper](https://marketplace.visualstudio.com/items?itemName=keesschollaart.vscode-home-assistant)
+* [indent-rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow) A simple extension to make indentation more readable
