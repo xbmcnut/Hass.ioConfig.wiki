@@ -3,3 +3,5 @@ VSCode is the goto Home Assistant editor. With the addition of a few extensions,
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=Zid0rbycnHE
 " target="_blank"><img src="http://img.youtube.com/vi/Zid0rbycnHE/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" /></a>
+
+* [Home Assistant Config Helper](https://marketplace.visualstudio.com/items?itemName=keesschollaart.vscode-home-assistant)
