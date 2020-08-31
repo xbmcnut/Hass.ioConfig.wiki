@@ -8,3 +8,4 @@ alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" /></a>
 * [indent-rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow). A simple extension to make indentation more readable
 * [Rainbow Brackets](https://marketplace.visualstudio.com/items?itemName=2gua.rainbow-brackets). Provide rainbow colors for the round brackets, the square brackets and the squiggly brackets
 * [Sort lines](https://marketplace.visualstudio.com/items?itemName=Tyriar.sort-lines). Sort lines of text in Visual Studio Code
+* [String Manipulation](https://marketplace.visualstudio.com/items?itemName=marclipovsky.string-manipulation). This extension provides string manipulation commands for any selected text as well as multiple selections
