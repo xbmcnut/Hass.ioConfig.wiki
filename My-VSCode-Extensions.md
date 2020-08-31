@@ -4,6 +4,6 @@ VSCode is the goto Home Assistant editor. With the addition of a few extensions,
 " target="_blank"><img src="http://img.youtube.com/vi/Zid0rbycnHE/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" /></a>
 
-* [Home Assistant Config Helper].(https://marketplace.visualstudio.com/items?itemName=keesschollaart.vscode-home-assistant)
-* [indent-rainbow].(https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow) A simple extension to make indentation more readable
-* [Rainbow Brackets].(https://marketplace.visualstudio.com/items?itemName=2gua.rainbow-brackets) Provide rainbow colors for the round brackets, the square brackets and the squiggly brackets
+* [Home Assistant Config Helper](https://marketplace.visualstudio.com/items?itemName=keesschollaart.vscode-home-assistant).
+* [indent-rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow). A simple extension to make indentation more readable
+* [Rainbow Brackets](https://marketplace.visualstudio.com/items?itemName=2gua.rainbow-brackets). Provide rainbow colors for the round brackets, the square brackets and the squiggly brackets
