@@ -4,3 +4,4 @@
 
 * [Adding a Shelly Door Window sensor with MQTT](https://github.com/xbmcnut/Hass.ioConfig/wiki/Adding-a-Shelly-Door-Window-sensor-with-MQTT)
 * [Conditions | Add inside Actions](https://github.com/xbmcnut/Hass.ioConfig/wiki/Conditions-%7C-Add-inside-Actions)
+* [Conditions | Checking for two states](https://github.com/xbmcnut/Hass.ioConfig/wiki/Conditions-%7C-Checking-for-two-states)
