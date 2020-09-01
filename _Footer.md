@@ -1,1 +1,1 @@
-[Homepage]
+[Homepage](https://github.com/xbmcnut/Hass.ioConfig/wiki)
