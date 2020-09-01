@@ -9,3 +9,4 @@
 * [Conditions | Checking for two states](https://github.com/xbmcnut/Hass.ioConfig/wiki/Conditions-%7C-Checking-for-two-states)
 * [Configure Xiaomi Hub using Home Assistant GUI](https://github.com/xbmcnut/Hass.ioConfig/wiki/Configure-Xiaomi-Hub-using-Home-Assistant-GUI)
 * [My VSCode Extensions](https://github.com/xbmcnut/Hass.ioConfig/wiki/My-VSCode-Extensions)
+* [Perform rounding directly in a MQTT sensor](https://github.com/xbmcnut/Hass.ioConfig/wiki/Perform-rounding-directly-in-a-MQTT-sensor)
