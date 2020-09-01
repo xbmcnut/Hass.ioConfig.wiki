@@ -10,3 +10,5 @@
 * [Configure Xiaomi Hub using Home Assistant GUI](https://github.com/xbmcnut/Hass.ioConfig/wiki/Configure-Xiaomi-Hub-using-Home-Assistant-GUI)
 * [My VSCode Extensions](https://github.com/xbmcnut/Hass.ioConfig/wiki/My-VSCode-Extensions)
 * [Perform rounding directly in a MQTT sensor](https://github.com/xbmcnut/Hass.ioConfig/wiki/Perform-rounding-directly-in-a-MQTT-sensor)
+* [Reusing YAML in Notifier templates}(https://github.com/xbmcnut/Hass.ioConfig/wiki/Reusing-YAML-in-Notifier-templates)
+* []()
