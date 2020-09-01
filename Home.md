@@ -15,4 +15,4 @@
 * [Tasmota Tips and Tricks](https://github.com/xbmcnut/Hass.ioConfig/wiki/Tasmota-Tips-and-Tricks)
 * [Testing DeConz Zigbee Events](https://github.com/xbmcnut/Hass.ioConfig/wiki/Testing-DeConz-Zigbee-Events)
 * [Understanding States for Locks](https://github.com/xbmcnut/Hass.ioConfig/wiki/Understanding-States-for-Locks)
-* []()
+* [Upgrade Downgrade Home Assistant via SSH](https://github.com/xbmcnut/Hass.ioConfig/wiki/Upgrade-Downgrade-Home-Assistant-via-SSH)
