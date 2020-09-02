@@ -2,8 +2,7 @@
 
 ### A collection of my tips and tricks for Home Assistant, Tasmota, MQTT and others. See the right-hand menu for topics and navigation. 
 
-
-You'll find some of my complete package files [here.](https://gist.github.com/xbmcnut) [**LINK**]
+### You'll find some of my complete package files [here.](https://gist.github.com/xbmcnut) [**LINK**]
 
 #### Table of Contents
 
