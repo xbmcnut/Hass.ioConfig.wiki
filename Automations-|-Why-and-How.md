@@ -1,6 +1,6 @@
 Work in progress... This is going to be a list of the common automations I use, why I made them, how they get used and the code behind them.
-1. Bedtime routine on Android app monitoring charge
-1. Coffee machine hack with Shelly and Xiaomi
+1. #### Bedtime routine on Android app monitoring charge
+1. #### Coffee machine hack with Shelly and Xiaomi
 ### 1. Cupboard/garage lights
 ### 1. Doorbell routine, display on TV
 ### 1. Fire alarm automation
