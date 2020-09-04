@@ -9,4 +9,4 @@ alt="IMAGE ALT TEXT HERE" width="480" height="320" border="10" /></a>
 * [Rainbow Brackets](https://marketplace.visualstudio.com/items?itemName=2gua.rainbow-brackets). Provide rainbow colors for the round brackets, the square brackets and the squiggly brackets
 * [Sort lines](https://marketplace.visualstudio.com/items?itemName=Tyriar.sort-lines). Sort lines of text in Visual Studio Code
 * [String Manipulation](https://marketplace.visualstudio.com/items?itemName=marclipovsky.string-manipulation). This extension provides string manipulation commands for any selected text as well as multiple selections. Allows_you_to_automatically_underscore_words
-* [UUID Generator](https://marketplace.visualstudio.com/items?itemName=netcorext.uuid-generator). Randomly generate a unique_id for use in yaml
+* [UUID Generator](https://marketplace.visualstudio.com/items?itemName=netcorext.uuid-generator). Randomly generate a unique_id for use in yaml. Allows the entity to be edited in the GUI.
