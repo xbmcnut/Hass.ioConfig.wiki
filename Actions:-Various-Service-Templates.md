@@ -18,3 +18,11 @@ script:
           {% endif %}
         entity_id: lock.frontdoor_deadbolt
 ```
+Another example:
+```
+action:
+     - service_template: "{% if is_state('sensor.pir_motion_sensor_status' , '1')
+        %} light.turn_on {% else %}
+        light.turn_off {% endif %}"
+       entity_id: light.pir_motion_sensor
+```
