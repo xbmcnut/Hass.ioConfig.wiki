@@ -4,3 +4,17 @@ When used directly in an Action sequence:
          %} rest_command.androidtv_doorbell
          {% endif %}"
 ```
+Use in a script:
+```
+script:
+  toggle_lock:
+    alias: 'Toggle Front Door Deadbolt'
+    sequence:
+      - service_template: >
+          {% if is_state('lock.frontdoor_deadbolt', 'unlocked') %}
+            lock.lock
+          {% else %}
+            lock.unlock
+          {% endif %}
+        entity_id: lock.frontdoor_deadbolt
+```
