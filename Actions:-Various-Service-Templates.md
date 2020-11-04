@@ -4,7 +4,7 @@ When used directly in an Action sequence:
          %} rest_command.androidtv_doorbell
          {% endif %}"
 ```
-Use in a script:
+Used in a script:
 ```
 script:
   toggle_lock:
